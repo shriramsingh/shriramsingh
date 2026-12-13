@@ -3,7 +3,7 @@
 <p align="center">📍 Jaipur, Rajasthan, India</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=600&lines=Senior+React+Native+Developer;Creator+of+TouchProof+(Live+on+Indus+Appstore);Creator+of+ADBSnap+(4K+Store+Asset+Studio);Creator+of+PromptTest+Studio+(Mobile+QA+IDE);5%2B+Years+iOS+%26+Android+Experience;TypeScript+%26+Redux+Toolkit+Expert;Oracle+Certified+AI+Agent+Studio;App+Store+%26+Play+Store+Deployments" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=600&lines=Senior+React+Native+Developer;Creator+of+TouchProof+(Live+on+Indus+Appstore);Creator+of+ADBSnap+(4K+Store+Asset+Studio);Creator+of+PromptTest+Studio+(Live+on+Winget);5%2B+Years+iOS+%26+Android+Experience;TypeScript+%26+Redux+Toolkit+Expert;Oracle+Certified+AI+Agent+Studio;App+Store+%26+Play+Store+Deployments" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 ## 👨‍💻 Professional Summary
 
 - 📸 **Creator of [ADBSnap](https://shriramsingh.github.io/adbsnap/)** — Automated 4K mobile screenshot framing & store asset studio published on [npm](https://www.npmjs.com/package/adbsnap) and the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=shriramsingh.adbsnap).
-- ⚡ **Creator of [PromptTest Studio](https://shriramsingh.github.io/prompttest-studio-site/)** — Autonomous mobile QA brain & visual desktop IDE for Android & React Native published on [npm](https://www.npmjs.com/package/prompttest).
+- ⚡ **Creator of [PromptTest Studio](https://shriramsingh.github.io/prompttest-studio-site/)** — Autonomous mobile QA brain & visual desktop IDE for Android & React Native published on [npm](https://www.npmjs.com/package/prompttest) and [Winget](https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/ShriramSingh/PromptTestStudio).
 - 🛡️ **Creator of [TouchProof](https://www.phonepeappstore.com/apps/tools/touchproof/com.touchproof.app/?page=details&id=com.touchproof.app)** — Production native Android utility live on PhonePe Indus Appstore featuring dual-sensor fusion and WindowManager touch interception.
 - 🚀 **Senior React Native Developer** with **5+ years of experience** delivering production-ready Android and iOS applications using **React Native & TypeScript**.
 - 🤖 **Oracle Certified Foundations Associate** in **Oracle Fusion AI Agent Studio**.
@@ -76,6 +76,9 @@
   <a href="https://www.npmjs.com/package/prompttest">
     <img src="https://img.shields.io/npm/v/prompttest.svg?color=cb3837&style=flat-square" alt="npm version" />
   </a>
+  <a href="https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/ShriramSingh/PromptTestStudio">
+    <img src="https://img.shields.io/winget/v/ShriramSingh.PromptTestStudio?style=flat-square&label=winget&color=0078D4" alt="Winget version" />
+  </a>
   <a href="https://shriramsingh.github.io/prompttest-studio-site/">
     <img src="https://img.shields.io/badge/docs-live-success.svg?style=flat-square" alt="Docs Portal" />
   </a>
@@ -93,6 +96,7 @@
 - 📸 **Visual Regression & Exclude Masks**: Pixel-level baseline comparisons with draggable exclude masks for dynamic areas.
 - 🤖 **Autonomous State-Graph DFS Explorer**: Crawls apps autonomously and discovers bugs without human intervention.
 - 🌐 **Documentation & Download Portal**: [shriramsingh.github.io/prompttest-studio-site](https://shriramsingh.github.io/prompttest-studio-site/)
+- 🪟 **Install on Windows via Winget**: `winget install ShriramSingh.PromptTestStudio`
 
 ---
 
