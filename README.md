@@ -3,7 +3,7 @@
 <p align="center">📍 Jaipur, Rajasthan, India</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=600&lines=Senior+React+Native+Developer;Creator+of+TouchProof+(Live+on+Indus+Appstore);Creator+of+ADBSnap+(4K+Store+Asset+Studio);Creator+of+PromptTest+Studio+(Live+on+Winget);5%2B+Years+iOS+%26+Android+Experience;TypeScript+%26+Redux+Toolkit+Expert;Oracle+Certified+AI+Agent+Studio;App+Store+%26+Play+Store+Deployments" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=600&lines=Senior+React+Native+Developer;Creator+of+BhuMetric+(Live+on+Indus+Appstore);Creator+of+TouchProof+(Live+on+Indus+Appstore);Creator+of+ADBSnap+(4K+Store+Asset+Studio);Creator+of+PromptTest+Studio+(Live+on+Winget);5%2B+Years+iOS+%26+Android+Experience;TypeScript+%26+Redux+Toolkit+Expert;Oracle+Certified+AI+Agent+Studio;App+Store+%26+Play+Store+Deployments" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -32,6 +32,7 @@
 - 📸 **Creator of [ADBSnap](https://shriramsingh.github.io/adbsnap/)** — Automated 4K mobile screenshot framing & store asset studio published on [npm](https://www.npmjs.com/package/adbsnap) and the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=shriramsingh.adbsnap).
 - ⚡ **Creator of [PromptTest Studio](https://shriramsingh.github.io/prompttest-studio-site/)** — Autonomous mobile QA brain & visual desktop IDE for Android & React Native published on [npm](https://www.npmjs.com/package/prompttest) and [Winget](https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/ShriramSingh/PromptTestStudio).
 - 🛡️ **Creator of [TouchProof](https://www.phonepeappstore.com/apps/tools/touchproof/com.touchproof.app/?page=details&id=com.touchproof.app)** — Production native Android utility live on PhonePe Indus Appstore featuring dual-sensor fusion and WindowManager touch interception.
+- 📐 **Creator of [BhuMetric](https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app)** — 100% offline React Native & Skia CAD land measurement suite live on PhonePe Indus Appstore with custom Kotlin/Swift PDF tiling, 4-corner homography, and *Batwara* polygon splitting.
 - 🚀 **Senior React Native Developer** with **5+ years of experience** delivering production-ready Android and iOS applications using **React Native & TypeScript**.
 - 🤖 **Oracle Certified Foundations Associate** in **Oracle Fusion AI Agent Studio**.
 - 📱 Experienced across **Restaurant, Education, Gaming, Utility, and Social Networking** products.
@@ -100,6 +101,32 @@
 
 ---
 
+### 📐 [BhuMetric — Offline CAD Land Measurement & Naksha Survey Suite](https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app)
+
+<p>
+  <a href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app">
+    <img src="https://img.shields.io/badge/Indus_Appstore-Live_Production-purple?style=flat-square" alt="Live on Indus Appstore" />
+  </a>
+  <a href="https://shriramsingh.github.io/bhumetric-community/">
+    <img src="https://img.shields.io/badge/Portal-bhumetric--community-green?style=flat-square&logo=github" alt="Community Portal" />
+  </a>
+  <img src="https://img.shields.io/badge/React_Native-Expo-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native Expo" />
+  <img src="https://img.shields.io/badge/Skia-60fps_Canvas-blue?style=flat-square" alt="React Native Skia" />
+  <img src="https://img.shields.io/badge/Native_Module-Kotlin_%26_Swift-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin and Swift" />
+  <img src="https://img.shields.io/badge/Privacy-100%25_Offline-success?style=flat-square" alt="100% Offline" />
+</p>
+
+> **Offline-first CAD land surveying & *Naksha* area calculator built for *Amins*, surveyors, farmers, and civil engineers — zero servers, zero telemetry.**
+
+- 📄 **Custom Native PDF Tile Engine**: Custom `LocalPdfRenderer` Expo module written in Kotlin (`PdfRenderer`) and Swift (`PDFKit`) rendering high-DPI revenue maps up to `6144px` without OOM crashes.
+- 🎯 **60fps Skia CAD Canvas & Loupe**: GPU-accelerated pinch/zoom canvas with a `2.5x` thumb-offset magnifying loupe, magnetic vertex snapping, live diagonal (*Vikarn*) labels, and sunlight contrast boost.
+- 📐 **4-Corner Homography & Scale Guardrails**: Rectifies tilted paper map photos via projective homography, supports `16"`/`32"`/`64" = 1 Mile` presets and 2-point ground ruler calibration, with self-intersection checks.
+- ✂️ ***Batwara* Partition & Regional *Lagga* Math**: Pure TypeScript core (63 Vitest tests) splitting irregular polygons by equal, weighted (*Hissa*), or target area with regional *Bigha/Katha/Dhur/Decimal* conversions.
+- 📦 **Local SQLite & Portable Bundles**: Offline `expo-sqlite` storage, printable *Najari Naksha* PDF reports, bilingual English/Hindi (`i18next`), and `.bhumetric` / `.bhumetricbackup` deep-link exports.
+- 🛍️ **Live Links**: [View on PhonePe Indus Appstore ↗](https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app) &bull; [Showcase & Docs Portal](https://shriramsingh.github.io/bhumetric-community/)
+
+---
+
 ### 🛡️ [TouchProof — Native Android Pocket & System Touch Shield](https://www.phonepeappstore.com/apps/tools/touchproof/com.touchproof.app/?page=details&id=com.touchproof.app)
 
 <p>
@@ -136,6 +163,7 @@
 ### 📱 Mobile & Core Languages
 <p>
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
@@ -149,6 +177,8 @@
 ### 🏗️ State & Architecture
 <p>
   <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Redux_Saga-999999?style=flat-square&logo=redux-saga&logoColor=white" alt="Redux Saga" />
   <img src="https://img.shields.io/badge/REST_APIs-0055DA?style=flat-square&logo=postman&logoColor=white" alt="REST APIs" />
 </p>
@@ -192,6 +222,7 @@
 | :--- | :--- | :--- |
 | 📸 [ADBSnap](https://shriramsingh.github.io/adbsnap/) | Automated 4K mobile screenshot framing & store asset studio ([npm](https://www.npmjs.com/package/adbsnap) &bull; [VS Code](https://marketplace.visualstudio.com/items?itemName=shriramsingh.adbsnap) &bull; [Showcase](https://shriramsingh.github.io/adbsnap/)) | `Node.js` `TypeScript` `Sharp` `VS Code API` |
 | ⚡ [PromptTest Studio](https://shriramsingh.github.io/prompttest-studio-site/) | Autonomous mobile QA brain & visual desktop IDE ([npm](https://www.npmjs.com/package/prompttest) &bull; [Docs Portal](https://shriramsingh.github.io/prompttest-studio-site/) &bull; [Community](https://github.com/shriramsingh/prompttest-community)) | `TypeScript` `Android ADB` `Tauri` `Vitest` |
+| 📐 [BhuMetric](https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app) | Offline CAD land surveying & *Naksha* measurement suite ([Live on Indus Appstore](https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app) &bull; [Portal](https://shriramsingh.github.io/bhumetric-community/)) | `React Native` `Expo` `Skia` `Kotlin/Swift` |
 | 🛡️ [TouchProof](https://www.phonepeappstore.com/apps/tools/touchproof/com.touchproof.app/?page=details&id=com.touchproof.app) | Production pocket touch guard & hardware ear guard ([Live on Indus Appstore](https://www.phonepeappstore.com/apps/tools/touchproof/com.touchproof.app/?page=details&id=com.touchproof.app)) | `Kotlin` `Jetpack Compose` `WindowManager` `Sensor Fusion` |
 | 🏛️ [GovJobsIndia](https://govjobsindia.vercel.app/) | National employment recruitment intelligence platform with streaming PDF extractor & crawler observatory ([Live Platform](https://govjobsindia.vercel.app/)) | `Next.js 16` `TypeScript` `MongoDB` `491 Tests` |
 | 🍽️ [KitchenConnect](https://kitchenconnect.vercel.app/) | Multi-tenant restaurant operations platform with real-time kitchen order dispatch & WAC inventory | `Next.js` `TypeScript` `Socket.IO` `Razorpay` |
@@ -199,7 +230,7 @@
 | 📦 [ParcelSafe](https://apps.apple.com/us/app/parcelsafe/id6469541487) | Smart IoT delivery vault & physical hardware security mobile client ([Live on App Store](https://apps.apple.com/us/app/parcelsafe/id6469541487)) | `React Native` `Bluetooth LE` `Apple IAP` `IoT` |
 | 💬 **Addy** | Cross-platform social matchmaking platform with Plaid financial tiers & AI face scanning | `React Native` `CometChat` `Plaid SDK` |
 | 🎥 **LoveLense** | Live video dating application with real-time audio/video streaming & interactive matches | `React Native` `Agora SDK` `WebRTC` |
-| 🚗 **CarWash** | On-demand doorstep automotive service app with booking, payments & push notifications | `React Native` `Firebase` `Razorpay` |
+| 🚗 **BubbleBath** | On-demand doorstep automotive service app with OTP job handshakes, pre/post inspections & Razorpay | `React Native` `Firebase` `Razorpay` |
 
 ---
 
