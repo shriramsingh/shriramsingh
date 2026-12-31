@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Shriram Singh</h1>
-<h3 align="center">Senior React Native Developer | 5+ Years Experience</h3>
+<h3 align="center">Senior React Native & Full-Stack Systems Engineer | 5+ Years Experience</h3>
 <p align="center">📍 Jaipur, Rajasthan, India</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=600&lines=Senior+React+Native+Developer;Creator+of+BhuMetric+(Live+on+Indus+Appstore);Creator+of+TouchProof+(Live+on+Indus+Appstore);Creator+of+ADBSnap+(4K+Store+Asset+Studio);Creator+of+PromptTest+Studio+(Live+on+Winget);5%2B+Years+iOS+%26+Android+Experience;TypeScript+%26+Redux+Toolkit+Expert;Oracle+Certified+AI+Agent+Studio;App+Store+%26+Play+Store+Deployments" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=640&lines=Senior+React+Native+%26+Full-Stack+Engineer;Creator+of+ForumDock+(Live+Event+%26+LinkedIn+Discovery);Creator+of+BhuMetric+(Live+on+Indus+Appstore);Creator+of+TouchProof+(Live+on+Indus+Appstore);Creator+of+ADBSnap+(4K+Store+Asset+Studio);Creator+of+PromptTest+Studio+(Live+on+Winget);Next.js+16%2C+TypeScript%2C+MongoDB+%26+LLM+Pipelines;5%2B+Years+iOS+%26+Android+Experience;Oracle+Certified+AI+Agent+Studio" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -29,11 +29,12 @@
 
 ## 👨‍💻 Professional Summary
 
+- 🧭 **Creator of [ForumDock](https://forumdock.vercel.app/)** — Full-stack Indian event & LinkedIn opportunity intelligence platform built with Next.js 16, React 19, MongoDB, and Zod v4 ([GitHub](https://github.com/shriramsingh/forumdock)).
 - 📸 **Creator of [ADBSnap](https://shriramsingh.github.io/adbsnap/)** — Automated 4K mobile screenshot framing & store asset studio published on [npm](https://www.npmjs.com/package/adbsnap) and the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=shriramsingh.adbsnap).
 - ⚡ **Creator of [PromptTest Studio](https://shriramsingh.github.io/prompttest-studio-site/)** — Autonomous mobile QA brain & visual desktop IDE for Android & React Native published on [npm](https://www.npmjs.com/package/prompttest) and [Winget](https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/ShriramSingh/PromptTestStudio).
 - 🛡️ **Creator of [TouchProof](https://www.phonepeappstore.com/apps/tools/touchproof/com.touchproof.app/?page=details&id=com.touchproof.app)** — Production native Android utility live on PhonePe Indus Appstore featuring dual-sensor fusion and WindowManager touch interception.
 - 📐 **Creator of [BhuMetric](https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app)** — 100% offline React Native & Skia CAD land measurement suite live on PhonePe Indus Appstore with custom Kotlin/Swift PDF tiling, 4-corner homography, and *Batwara* polygon splitting.
-- 🚀 **Senior React Native Developer** with **5+ years of experience** delivering production-ready Android and iOS applications using **React Native & TypeScript**.
+- 🚀 **Senior React Native & Full-Stack Systems Engineer** with **5+ years of experience** shipping production Android/iOS mobile apps and Next.js / Node.js / MongoDB web intelligence platforms.
 - 🤖 **Oracle Certified Foundations Associate** in **Oracle Fusion AI Agent Studio**.
 - 📱 Experienced across **Restaurant, Education, Gaming, Utility, and Social Networking** products.
 - ⚡ Expert in **Redux Toolkit, Context API, REST APIs, Firebase, Payment Gateways (Stripe, Razorpay), Real-time Chat (CometChat), Video (Agora)**, and Performance Optimization.
@@ -43,6 +44,30 @@
 ---
 
 ## 🌟 Featured Engineering & Products
+
+### 🧭 [ForumDock — Indian Event & Opportunity Discovery Platform](https://forumdock.vercel.app/)
+
+<p>
+  <a href="https://forumdock.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Platform-forumdock.vercel.app-1D4ED8?style=flat-square&logo=vercel&logoColor=white" alt="Live on Vercel" />
+  </a>
+  <a href="https://github.com/shriramsingh/forumdock">
+    <img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" />
+  </a>
+  <img src="https://img.shields.io/badge/Next.js_16-React_19-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
+  <img src="https://img.shields.io/badge/Tests-112_Passed_(29_Suites)-047857?style=flat-square" alt="112 Tests Passed" />
+  <img src="https://img.shields.io/badge/Security-SSRF_Guard_%2B_Zod_v4-D97706?style=flat-square" alt="SSRF Guard and Zod v4" />
+</p>
+
+> **Real-time event aggregator and whitelist-guided LinkedIn opportunity explorer engineered with circuit-broken search providers, IST precision & telemetry.**
+
+- ⚡ **Curated Directory & LinkedIn Separation**: Isolates verified hackathons, summits, and hiring drives (Unstop, Lu.ma, organizer sites) from real-time LinkedIn announcements, fellowships, and startup grants.
+- 🔍 **Whitelist-Guarded Live Search**: Compiles approved topic and city queries across 5 search providers (TinyFish, Bright Data, Apify, Serper, Tavily) with SWR caching, daily caps, and circuit-breaker failover.
+- 🧠 **Deterministic Core + Optional AI**: Normalizes INR prize/grant brackets, entry fees, and strict IST schedules deterministically first, invoking Gemini/Groq/OpenAI/Ollama overlays (Zod v4 validated) only for missing fields.
+- 🛡️ **Executive Command Center & Guardrails**: Protected admin telemetry (`Job A` vs. `Job B` provider scorecards), SSRF protection, 48-hour expiry buffers, and **112 passing unit tests across 29 suites**.
+- 🌐 **Live Links**: [Open forumdock.vercel.app ↗](https://forumdock.vercel.app/) &bull; [Portfolio Case Study](https://shriramsingh-devvercel.vercel.app/projects/forumdock) &bull; [GitHub Repository](https://github.com/shriramsingh/forumdock)
+
+---
 
 ### 📸 [ADBSnap — 4K Mobile Device Framing & Store Asset Studio](https://shriramsingh.github.io/adbsnap/)
 
@@ -160,6 +185,19 @@
 
 ## 🛠️ Technical Skills & Ecosystem
 
+### 🌐 Full-Stack Web, Backend & AI Systems
+<p>
+  <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Zod_v4-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/LLM_Pipelines-1D4ED8?style=flat-square&logo=openai&logoColor=white" alt="LLM Pipelines" />
+</p>
+
 ### 📱 Mobile & Core Languages
 <p>
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
@@ -220,6 +258,7 @@
 
 | Product / Project | Description & Highlights | Tech Stack |
 | :--- | :--- | :--- |
+| 🧭 [ForumDock](https://forumdock.vercel.app/) | Full-stack Indian event aggregator & live LinkedIn opportunity explorer ([Live Platform](https://forumdock.vercel.app/) &bull; [Case Study](https://shriramsingh-devvercel.vercel.app/projects/forumdock) &bull; [GitHub](https://github.com/shriramsingh/forumdock)) | `Next.js 16` `React 19` `MongoDB` `Zod v4` `112 Tests` |
 | 📸 [ADBSnap](https://shriramsingh.github.io/adbsnap/) | Automated 4K mobile screenshot framing & store asset studio ([npm](https://www.npmjs.com/package/adbsnap) &bull; [VS Code](https://marketplace.visualstudio.com/items?itemName=shriramsingh.adbsnap) &bull; [Showcase](https://shriramsingh.github.io/adbsnap/)) | `Node.js` `TypeScript` `Sharp` `VS Code API` |
 | ⚡ [PromptTest Studio](https://shriramsingh.github.io/prompttest-studio-site/) | Autonomous mobile QA brain & visual desktop IDE ([npm](https://www.npmjs.com/package/prompttest) &bull; [Docs Portal](https://shriramsingh.github.io/prompttest-studio-site/) &bull; [Community](https://github.com/shriramsingh/prompttest-community)) | `TypeScript` `Android ADB` `Tauri` `Vitest` |
 | 📐 [BhuMetric](https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app) | Offline CAD land surveying & *Naksha* measurement suite ([Live on Indus Appstore](https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app) &bull; [Portal](https://shriramsingh.github.io/bhumetric-community/)) | `React Native` `Expo` `Skia` `Kotlin/Swift` |
